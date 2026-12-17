@@ -1,0 +1,34 @@
+name: Actualizar convocatorias del BOE
+on:
+  schedule:
+    - cron: '37 8 * * *'
+  workflow_dispatch:
+  push:
+    paths:
+      - 'scripts/update_boe.py'
+      - 'tests/test_boe.py'
+      - '.github/workflows/refresh-boe.yml'
+permissions:
+  contents: write
+concurrency:
+  group: refresh-boe-main
+  cancel-in-progress: false
+jobs:
+  refresh:
+    if: github.ref == 'refs/heads/main' && github.event.repository.private == false
+    runs-on: ubuntu-latest
+    timeout-minutes: 8
+    steps:
+      - uses: actions/checkout@11bd71901bbe5b1630ceea73d27597364c9af683
+      - name: Test parser
+        run: python3 -m unittest discover -s tests
+      - name: Refresh from official data
+        run: python3 scripts/update_boe.py
+      - name: Commit new snapshot if changed
+        run: |
+          if git diff --quiet -- data/boe.json; then exit 0; fi
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add data/boe.json
+          git commit -m "Actualizar publicaciones del BOE"
+          git push origin HEAD:main
