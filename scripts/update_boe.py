@@ -1,6 +1,7 @@
 """Download only official BOE summary metadata; never claim an application is open."""
 import datetime as dt
 import json
+import html
 import re
 import sys
 import time
@@ -14,6 +15,10 @@ import unicodedata
 ROOT = Path(__file__).resolve().parent.parent
 TARGET = ROOT / "data" / "boe.json"
 BASE = "https://www.boe.es/datosabiertos/api/boe/sumario/"
+HOME = ROOT / "index.html"
+START = "<!-- BOE:START -->"
+END = "<!-- BOE:END -->"
+LABELS = {"empleo": "Empleo público", "ayudas": "Ayudas y subvenciones", "becas": "Becas"}
 LICENSE = "https://www.boe.es/informacion/aviso_legal/"
 LIMIT = 7_000_000
 
@@ -23,7 +28,7 @@ def normal(s):
 def category(section, title):
     t = normal(title)
     # Only new notices (not outcomes, corrections or internal personnel moves).
-    if re.search(r"\b(modificacion|correccion|rectificacion|adjudicacion|se resuelve|promocion interna|libre designacion|lista de|nombramiento)\b", t):
+    if re.search(r"\b(modificacion|correccion|rectificacion|adjudicacion|se modifica|se corrige|se rectifica|se adjudica|se resuelve|promocion interna|libre designacion|lista de|nombramiento)\b", t):
         return None
     if section == "2B" and (re.search(r"convocatoria para proveer (?:una|varias|\d+) plazas?\b", t) or
                             re.search(r"se convoca[n]? (?:un )?proceso[s]? selectivo[s]?.*\b(?:acceso libre|turno libre)\b", t)):
@@ -68,6 +73,34 @@ def fetch(day):
         if error.code==404: return []
         raise
 
+def render_home(data):
+    """Replace only the marked, generated HTML block, escaping all source fields."""
+    esc = html.escape
+    checked = data["checked_at"]
+    cards = [f'<div class="boe-grid" id="boe-results" data-checked="{esc(checked)}">']
+    for row in data["entries"]:
+        cat = row["category"]
+        source_date=dt.date.fromisoformat(row["published"]).strftime("%d/%m/%Y")
+        cards.append(
+            f'<article class="boe-card" data-category="{esc(cat)}">'
+            f'<span class="boe-cat">{esc(LABELS[cat])} · España</span>'
+            f'<h3>{esc(row["title"])}</h3>'
+            f'<small>Publicado el {source_date} · {esc(row["id"])}</small>'
+            f'<a href="{esc(row["url"],quote=True)}" rel="noreferrer">Consultar anuncio oficial →</a>'
+            '</article>'
+        )
+    cards.append('</div>')
+    source = HOME.read_text(encoding="utf-8")
+    if source.count(START)!=1 or source.count(END)!=1:
+        raise ValueError("Missing or duplicated homepage block")
+    before, tail = source.split(START)
+    _, after = tail.split(END)
+    new = before + START + "".join(cards) + END + after
+    if new != source:
+        tmp=HOME.with_suffix(".tmp")
+        tmp.write_text(new,encoding="utf-8")
+        tmp.replace(HOME)
+
 def refresh():
     today=dt.datetime.now(ZoneInfo("Europe/Madrid")).date()
     entries={}
@@ -85,6 +118,7 @@ def refresh():
         tmp=TARGET.with_suffix(".tmp")
         tmp.write_text(text,encoding="utf-8")
         tmp.replace(TARGET)
+    render_home(new)
     print(f"{len(rows)} selected official notices; data checked {today}")
 
 if __name__=="__main__":

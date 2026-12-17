@@ -13,6 +13,7 @@ class TestBoe(unittest.TestCase):
         self.assertEqual(category("5B","Extracto por el que se convocan becas"),"becas")
         self.assertEqual(category("3","Se convocan ayudas a la investigación"),"ayudas")
         self.assertIsNone(category("5B","Extracto de modificación por el que se convocan ayudas"))
+        self.assertIsNone(category("5B","Resolución por la que se modifica la convocatoria de subvenciones"))
     def test_xml(self):
         xml=b"""<response><status><code>200</code></status><data><sumario><metadatos><fecha_publicacion>20261217</fecha_publicacion></metadatos><diario><seccion codigo="2B"><departamento><epigrafe><item><identificador>BOE-A-2026-1</identificador><titulo>Convocatoria para proveer una plaza</titulo><url_html>https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-1</url_html></item><item><identificador>BOE-A-2026-2</identificador><titulo>Convocatoria para proveer una plaza</titulo><url_html>https://example.com</url_html></item></epigrafe></departamento></seccion></diario></sumario></data></response>"""
         items=parse(xml,datetime.date(2026,12,17))
