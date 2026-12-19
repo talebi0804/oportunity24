@@ -31,6 +31,49 @@
 <p>Si buscas otras fechas o un proceso específico, consulta el <a href="https://www.boe.es/diario_boe/">sumario oficial del BOE</a>.</p>
 </section>
 <aside class="notice"><h2 style="margin-top:0">Antes de presentar una solicitud</h2><ol class="guides"><li>Abre el anuncio oficial y comprueba el puesto, el plazo y los requisitos.</li><li>Verifica dónde debes entregar la solicitud y las condiciones del proceso. Consulta posibles rectificaciones en la fuente.</li><li>Desconfía de ofertas que pidan dinero a cambio de conseguir una entrevista o contratarte. Nunca compartas tus documentos con una empresa sin verificar.</li></ol>OPORTUNITY 24 no contrata, no recibe solicitudes, no cobra y no garantiza empleo o ayudas.</aside>
+<section id="o24-stats" lang="es" hidden aria-labelledby="o24-stats-title">
+<style>#o24-stats{margin:1rem auto;max-width:42rem;padding:1rem;background:#fff;color:#14213a;border:1px solid #cedae5;border-radius:14px;text-align:left;font:1rem/1.5 system-ui}#o24-stats h2{font-size:1.1rem;margin:0}#o24-stats button{margin:.3rem .4rem .3rem 0;border:1px solid #155396;border-radius:10px;padding:.7rem 1rem;background:white;color:#155396;font:inherit;cursor:pointer}#o24-stats button[aria-pressed=true]{background:#155396;color:white}</style>
+<h2 id="o24-stats-title">Estadísticas opcionales</h2>
+<p>¿Nos permites medir las visitas y el tiempo de carga de las páginas de este sitio en esta pestaña con Cloudflare Web Analytics? Solo se activa si aceptas. Puedes cambiar de opinión aquí en cualquier momento. <a href="/privacidad">Privacidad</a></p>
+<button type="button" id="stats-yes">Aceptar</button><button type="button" id="stats-no">Rechazar</button>
+<div role="status" id="stats-status"></div>
+<script>
+(()=>{
+  const token=location.hostname==='oportunity24.pages.dev'?'fd7f5edcb43a4a42b70a0e4bfc8ac642':location.hostname==='oportunity24.achraftalebi04.workers.dev'?'913ef821c6e349fe8fecd029dc58879d':'';
+  if(!token||location.search||location.hash.includes('?'))return;
+  const box=document.getElementById('o24-stats'),yes=box.querySelector('#stats-yes'),no=box.querySelector('#stats-no'),status=box.querySelector('#stats-status'),key='o24.stats.v2';
+  let choice='',loaded=false;
+  try{choice=sessionStorage.getItem(key)||''}catch{}
+  function render(){
+    yes.setAttribute('aria-pressed',String(choice==='yes'));
+    no.setAttribute('aria-pressed',String(choice==='no'));
+    status.textContent=choice==='yes'?'Has aceptado en esta pestaña. Para retirar el permiso, pulsa Rechazar.':choice==='no'?'Has rechazado las estadísticas.':'Estadísticas desactivadas.';
+    if(choice!=='yes'||loaded)return;
+    loaded=true;
+    const script=document.createElement('script');
+    script.type='module';
+    script.src='https://static.cloudflareinsights.com/beacon.min.js';
+    script.setAttribute('data-cf-beacon',JSON.stringify({token,spa:false}));
+    script.onerror=()=>{status.textContent='No se ha podido cargar la analítica.'};
+    document.body.appendChild(script);
+  }
+  function choose(value){
+    choice=value;
+    try{sessionStorage.setItem(key,value)}catch{}
+    if(loaded&&value==='no'){location.reload();return}
+    render();
+  }
+  yes.onclick=()=>choose('yes');
+  no.onclick=()=>choose('no');
+  window.addEventListener('pageshow',event=>{
+    if(!event.persisted)return;
+    try{choice=sessionStorage.getItem(key)||''}catch{choice=''}
+    if(loaded&&choice!=='yes'){location.reload();return}
+    render();
+  });
+  box.hidden=false;render();
+})();
+</script></section>
 <footer><a href="/">Volver a la portada</a> · <a href="/international">Otros países</a> · <a href="/privacidad">Privacidad y transparencia</a></footer>
 </main>
 <script src="/convocatorias.js" defer></script>
