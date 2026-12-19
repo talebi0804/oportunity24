@@ -45,7 +45,50 @@ article a{margin-top:auto;padding:.6rem 0}article p{color:#425676}small{display:
 <li><span lang="es">Compara el horario, el salario por hora o por mes y el coste del desplazamiento. Revisa los idiomas y permisos que exige cada oferta.</span><span lang="en" hidden>Compare hours, hourly or monthly pay and commuting costs. Check each listing for language and permit requirements.</span><span lang="fr" hidden>Comparez les horaires, le salaire horaire ou mensuel et les frais de transport. Vérifiez les langues et les autorisations exigées.</span></li>
 <li><span lang="es">Adapta el CV al puesto. Por ejemplo, si has trabajado en reparto, indica las rutas que cubrías y los vehículos que manejabas.</span><span lang="en" hidden>Tailor your CV to the role. For delivery work, describe the routes you covered and vehicles you drove.</span><span lang="fr" hidden>Adaptez votre CV au poste. Pour la livraison, précisez les trajets effectués et les véhicules conduits.</span></li></ol>
 <a href="https://europass.europa.eu/es/create-europass-cv"><span lang="es">Crear mi CV en Europass</span><span lang="en" hidden>Create a Europass CV (Spanish)</span><span lang="fr" hidden>Créer un CV Europass (espagnol)</span></a> · <a href="/convocatorias"><span lang="es">Convocatorias del BOE</span><span lang="en" hidden>Spanish public notices (ES)</span><span lang="fr" hidden>Annonces publiques espagnoles (ES)</span></a></aside>
-</main><footer><span lang="es">Directorio independiente y gratuito. Los ejemplos son términos de búsqueda. Comprueba las vacantes y los requisitos en cada portal. Aquí no pedimos pagos ni registros ni garantizamos empleo.</span><span lang="en" hidden>Free independent directory. Examples are search terms. Check vacancies and eligibility on each portal. No accounts, payments or job guarantees here.</span><span lang="fr" hidden>Annuaire indépendant et gratuit. Les exemples sont des mots-clés. Vérifiez les offres et leurs conditions sur chaque portail. Aucun paiement, aucune inscription ni garantie d’emploi ici.</span> <a href="/privacidad" lang="es">Privacidad y transparencia (ES)</a></footer>
+</main><section id="o24-stats" lang="es" hidden aria-labelledby="o24-stats-title">
+<style>#o24-stats{margin:1rem auto;max-width:42rem;padding:1rem;background:#fff;color:#14213a;border:1px solid #cedae5;border-radius:14px;text-align:left;font:1rem/1.5 system-ui}#o24-stats h2{font-size:1.1rem;margin:0}#o24-stats button{margin:.3rem .4rem .3rem 0;border:1px solid #155396;border-radius:10px;padding:.7rem 1rem;background:white;color:#155396;font:inherit;cursor:pointer}#o24-stats button[aria-pressed=true]{background:#155396;color:white}</style>
+<h2 id="o24-stats-title">Estadísticas opcionales</h2>
+<p>¿Nos permites medir las visitas y el tiempo de carga de las páginas de este sitio en esta pestaña con Cloudflare Web Analytics? Solo se activa si aceptas. Puedes cambiar de opinión aquí en cualquier momento. <a href="/privacidad">Privacidad</a></p>
+<button type="button" id="stats-yes">Aceptar</button><button type="button" id="stats-no">Rechazar</button>
+<div role="status" id="stats-status"></div>
+<script>
+(()=>{
+  const token=location.hostname==='oportunity24.pages.dev'?'fd7f5edcb43a4a42b70a0e4bfc8ac642':location.hostname==='oportunity24.achraftalebi04.workers.dev'?'913ef821c6e349fe8fecd029dc58879d':'';
+  if(!token||location.search||location.hash.includes('?'))return;
+  const box=document.getElementById('o24-stats'),yes=box.querySelector('#stats-yes'),no=box.querySelector('#stats-no'),status=box.querySelector('#stats-status'),key='o24.stats.v2';
+  let choice='',loaded=false;
+  try{choice=sessionStorage.getItem(key)||''}catch{}
+  function render(){
+    yes.setAttribute('aria-pressed',String(choice==='yes'));
+    no.setAttribute('aria-pressed',String(choice==='no'));
+    status.textContent=choice==='yes'?'Has aceptado en esta pestaña. Para retirar el permiso, pulsa Rechazar.':choice==='no'?'Has rechazado las estadísticas.':'Estadísticas desactivadas.';
+    if(choice!=='yes'||loaded)return;
+    loaded=true;
+    const script=document.createElement('script');
+    script.type='module';
+    script.src='https://static.cloudflareinsights.com/beacon.min.js';
+    script.setAttribute('data-cf-beacon',JSON.stringify({token,spa:false}));
+    script.onerror=()=>{status.textContent='No se ha podido cargar la analítica.'};
+    document.body.appendChild(script);
+  }
+  function choose(value){
+    choice=value;
+    try{sessionStorage.setItem(key,value)}catch{}
+    if(loaded&&value==='no'){location.reload();return}
+    render();
+  }
+  yes.onclick=()=>choose('yes');
+  no.onclick=()=>choose('no');
+  window.addEventListener('pageshow',event=>{
+    if(!event.persisted)return;
+    try{choice=sessionStorage.getItem(key)||''}catch{choice=''}
+    if(loaded&&choice!=='yes'){location.reload();return}
+    render();
+  });
+  box.hidden=false;render();
+})();
+</script></section>
+<footer><span lang="es">Directorio independiente y gratuito. Los ejemplos son términos de búsqueda. Comprueba las vacantes y los requisitos en cada portal. Aquí no pedimos pagos ni registros ni garantizamos empleo.</span><span lang="en" hidden>Free independent directory. Examples are search terms. Check vacancies and eligibility on each portal. No accounts, payments or job guarantees here.</span><span lang="fr" hidden>Annuaire indépendant et gratuit. Les exemples sont des mots-clés. Vérifiez les offres et leurs conditions sur chaque portail. Aucun paiement, aucune inscription ni garantie d’emploi ici.</span> <a href="/privacidad" lang="es">Privacidad y transparencia (ES)</a></footer>
 <script>
 const byId=id=>document.getElementById(id);
 const q=byId('q'), lang=byId('language');
