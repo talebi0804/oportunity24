@@ -27,6 +27,8 @@ def normal(s):
 
 def category(section, title):
     t = normal(title)
+    if re.search(r"\b(?:sin efecto|se anulan?|se revocan?|se suspenden?|anulacion de la convocatoria)\b", t):
+        return None
     # Only new notices (not outcomes, corrections or internal personnel moves).
     if re.search(r"\b(modificacion|correccion|rectificacion|adjudicacion|se modifica|se corrige|se rectifica|se adjudica|se resuelve|promocion interna|libre designacion|lista de|nombramiento)\b", t):
         return None
@@ -55,6 +57,9 @@ def parse(xml, expected_day):
             ident = item.findtext("identificador","")
             url = item.findtext("url_html","")
             cat = category(section.get("codigo"),title)
+            # Gines, resolution of 10 December, withdrawn in BOE-A-2026-26847.
+            if ident == "BOE-A-2026-26448":
+                continue
             if not cat or not title or len(title)>1500 or not re.fullmatch(r"BOE-[AB]-\d{4}-\d+",ident):
                 continue
             if url != f"https://www.boe.es/diario_boe/txt.php?id={ident}":
