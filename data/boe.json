@@ -1,9 +1,93 @@
 {
   "source": "Agencia Estatal Boletín Oficial del Estado",
   "license": "https://www.boe.es/informacion/aviso_legal/",
-  "checked_at": "2026-12-25",
+  "checked_at": "2026-12-26",
   "partial": false,
   "entries": [
+    {
+      "id": "BOE-A-2026-27256",
+      "title": "Resolución de 22 de diciembre de 2026, del Ayuntamiento de Toledo, Patronato Municipal del Teatro de Rojas, referente a la convocatoria para proveer varias plazas.",
+      "url": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-27256",
+      "category": "empleo",
+      "published": "2026-12-26"
+    },
+    {
+      "id": "BOE-A-2026-27255",
+      "title": "Resolución de 22 de diciembre de 2026, del Ayuntamiento de Monreal de Ariza (Zaragoza), referente a la convocatoria para proveer una plaza.",
+      "url": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-27255",
+      "category": "empleo",
+      "published": "2026-12-26"
+    },
+    {
+      "id": "BOE-A-2026-27254",
+      "title": "Resolución de 22 de diciembre de 2026, del Ayuntamiento de Pol (Lugo), referente a la convocatoria para proveer una plaza.",
+      "url": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-27254",
+      "category": "empleo",
+      "published": "2026-12-26"
+    },
+    {
+      "id": "BOE-A-2026-27253",
+      "title": "Resolución de 22 de diciembre de 2026, del Cabildo Insular de Tenerife (Santa Cruz de Tenerife), referente a la convocatoria para proveer varias plazas.",
+      "url": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-27253",
+      "category": "empleo",
+      "published": "2026-12-26"
+    },
+    {
+      "id": "BOE-A-2026-27252",
+      "title": "Resolución de 22 de diciembre de 2026, del Ayuntamiento de Mengíbar (Jaén), referente a la convocatoria para proveer una plaza.",
+      "url": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-27252",
+      "category": "empleo",
+      "published": "2026-12-26"
+    },
+    {
+      "id": "BOE-A-2026-27251",
+      "title": "Resolución de 22 de diciembre de 2026, de la Comarca del Bajo Aragón (Teruel), referente a la convocatoria para proveer una plaza.",
+      "url": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-27251",
+      "category": "empleo",
+      "published": "2026-12-26"
+    },
+    {
+      "id": "BOE-A-2026-27250",
+      "title": "Resolución de 22 de diciembre de 2026, del Ayuntamiento de Carreño (Asturias), referente a la convocatoria para proveer una plaza.",
+      "url": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-27250",
+      "category": "empleo",
+      "published": "2026-12-26"
+    },
+    {
+      "id": "BOE-A-2026-27249",
+      "title": "Resolución de 21 de diciembre de 2026, del Cabildo Insular de Las Palmas de Gran Canaria (Las Palmas), referente a la convocatoria para proveer una plaza.",
+      "url": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-27249",
+      "category": "empleo",
+      "published": "2026-12-26"
+    },
+    {
+      "id": "BOE-A-2026-27248",
+      "title": "Resolución de 21 de diciembre de 2026, del Ayuntamiento de Fuentes (Cuenca), referente a la convocatoria para proveer una plaza.",
+      "url": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-27248",
+      "category": "empleo",
+      "published": "2026-12-26"
+    },
+    {
+      "id": "BOE-A-2026-27247",
+      "title": "Resolución de 21 de diciembre de 2026, del Ayuntamiento de Pájara (Las Palmas), referente a la convocatoria para proveer varias plazas.",
+      "url": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-27247",
+      "category": "empleo",
+      "published": "2026-12-26"
+    },
+    {
+      "id": "BOE-A-2026-27246",
+      "title": "Resolución de 18 de diciembre de 2026, del Cabildo Insular de Tenerife (Santa Cruz de Tenerife), referente a la convocatoria para proveer varias plazas.",
+      "url": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-27246",
+      "category": "empleo",
+      "published": "2026-12-26"
+    },
+    {
+      "id": "BOE-A-2026-27243",
+      "title": "Resolución de 21 de diciembre de 2026, de la Delegación Especial del Estado en el Consorcio de la Zona Franca de Vigo, por la que se convoca proceso selectivo para ingreso, por el sistema general de acceso libre, en plazas de personal laboral fijo.",
+      "url": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-27243",
+      "category": "empleo",
+      "published": "2026-12-26"
+    },
     {
       "id": "BOE-A-2026-27185",
       "title": "Resolución de 14 de diciembre de 2026, de la Universidad de Oviedo, por la que se convoca proceso selectivo para la provisión, por el sistema general de acceso libre, de plaza de personal laboral de la categoría de Técnico Especialista en Delineación.",
@@ -941,188 +1025,6 @@
       "url": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-26698",
       "category": "empleo",
       "published": "2026-12-21"
-    },
-    {
-      "id": "BOE-A-2026-26622",
-      "title": "Resolución de 15 de diciembre de 2026, de la Agrupación Secretarial de los Ayuntamientos de Benabarre y Tolva (Huesca), referente a la convocatoria para proveer una plaza.",
-      "url": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-26622",
-      "category": "empleo",
-      "published": "2026-12-19"
-    },
-    {
-      "id": "BOE-A-2026-26621",
-      "title": "Resolución de 14 de diciembre de 2026, del Ayuntamiento de La Solana (Ciudad Real), referente a la convocatoria para proveer una plaza.",
-      "url": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-26621",
-      "category": "empleo",
-      "published": "2026-12-19"
-    },
-    {
-      "id": "BOE-A-2026-26620",
-      "title": "Resolución de 14 de diciembre de 2026, del Ayuntamiento de Sant Vicenç dels Horts (Barcelona), referente a la convocatoria para proveer una plaza.",
-      "url": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-26620",
-      "category": "empleo",
-      "published": "2026-12-19"
-    },
-    {
-      "id": "BOE-A-2026-26619",
-      "title": "Resolución de 14 de diciembre de 2026, del Ayuntamiento de Pájara (Las Palmas), referente a la convocatoria para proveer varias plazas.",
-      "url": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-26619",
-      "category": "empleo",
-      "published": "2026-12-19"
-    },
-    {
-      "id": "BOE-A-2026-26618",
-      "title": "Resolución de 14 de diciembre de 2026, del Ayuntamiento de Sueca (Valencia/València), referente a la convocatoria para proveer una plaza.",
-      "url": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-26618",
-      "category": "empleo",
-      "published": "2026-12-19"
-    },
-    {
-      "id": "BOE-A-2026-26617",
-      "title": "Resolución de 14 de diciembre de 2026, de la Mancomunidad Intermunicipal Voluntaria de O Ribeiro (Ourense), referente a la convocatoria para proveer varias plazas.",
-      "url": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-26617",
-      "category": "empleo",
-      "published": "2026-12-19"
-    },
-    {
-      "id": "BOE-A-2026-26616",
-      "title": "Resolución de 14 de diciembre de 2026, del Ayuntamiento de San Juan del Puerto (Huelva), referente a la convocatoria para proveer una plaza.",
-      "url": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-26616",
-      "category": "empleo",
-      "published": "2026-12-19"
-    },
-    {
-      "id": "BOE-A-2026-26615",
-      "title": "Resolución de 14 de diciembre de 2026, del Ayuntamiento de Isla Mayor (Sevilla), referente a la convocatoria para proveer varias plazas.",
-      "url": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-26615",
-      "category": "empleo",
-      "published": "2026-12-19"
-    },
-    {
-      "id": "BOE-A-2026-26614",
-      "title": "Resolución de 14 de diciembre de 2026, del Ayuntamiento de Almonaster la Real (Huelva), referente a la convocatoria para proveer una plaza.",
-      "url": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-26614",
-      "category": "empleo",
-      "published": "2026-12-19"
-    },
-    {
-      "id": "BOE-A-2026-26613",
-      "title": "Resolución de 14 de diciembre de 2026, del Ayuntamiento de Cariñena (Zaragoza), referente a la convocatoria para proveer una plaza.",
-      "url": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-26613",
-      "category": "empleo",
-      "published": "2026-12-19"
-    },
-    {
-      "id": "BOE-A-2026-26612",
-      "title": "Resolución de 14 de diciembre de 2026, del Ayuntamiento de El Vendrell (Tarragona), referente a la convocatoria para proveer una plaza.",
-      "url": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-26612",
-      "category": "empleo",
-      "published": "2026-12-19"
-    },
-    {
-      "id": "BOE-A-2026-26611",
-      "title": "Resolución de 14 de diciembre de 2026, del Ayuntamiento de Caldes de Montbui (Barcelona), referente a la convocatoria para proveer una plaza.",
-      "url": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-26611",
-      "category": "empleo",
-      "published": "2026-12-19"
-    },
-    {
-      "id": "BOE-A-2026-26610",
-      "title": "Resolución de 14 de diciembre de 2026, del Ayuntamiento de Bailén (Jaén), referente a la convocatoria para proveer una plaza.",
-      "url": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-26610",
-      "category": "empleo",
-      "published": "2026-12-19"
-    },
-    {
-      "id": "BOE-A-2026-26609",
-      "title": "Resolución de 14 de diciembre de 2026, del Ayuntamiento de Andratx (Illes Balears), referente a la convocatoria para proveer una plaza.",
-      "url": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-26609",
-      "category": "empleo",
-      "published": "2026-12-19"
-    },
-    {
-      "id": "BOE-A-2026-26608",
-      "title": "Resolución de 14 de diciembre de 2026, del Ayuntamiento de Almuñécar (Granada), referente a la convocatoria para proveer varias plazas.",
-      "url": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-26608",
-      "category": "empleo",
-      "published": "2026-12-19"
-    },
-    {
-      "id": "BOE-A-2026-26607",
-      "title": "Resolución de 14 de diciembre de 2026, del Consejo Insular de Menorca (Illes Balears), referente a la convocatoria para proveer varias plazas.",
-      "url": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-26607",
-      "category": "empleo",
-      "published": "2026-12-19"
-    },
-    {
-      "id": "BOE-A-2026-26606",
-      "title": "Resolución de 14 de diciembre de 2026, del Ayuntamiento de Bullas (Murcia), referente a la convocatoria para proveer una plaza.",
-      "url": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-26606",
-      "category": "empleo",
-      "published": "2026-12-19"
-    },
-    {
-      "id": "BOE-A-2026-26605",
-      "title": "Resolución de 11 de diciembre de 2026, del Ayuntamiento de Galbarros (Burgos), referente a la convocatoria para proveer una plaza.",
-      "url": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-26605",
-      "category": "empleo",
-      "published": "2026-12-19"
-    },
-    {
-      "id": "BOE-A-2026-26604",
-      "title": "Resolución de 11 de diciembre de 2026, del Ayuntamiento de Sant Cugat del Vallès (Barcelona), referente a la convocatoria para proveer una plaza.",
-      "url": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-26604",
-      "category": "empleo",
-      "published": "2026-12-19"
-    },
-    {
-      "id": "BOE-A-2026-26603",
-      "title": "Resolución de 11 de diciembre de 2026, del Ayuntamiento de Las Rozas de Madrid (Madrid), referente a la convocatoria para proveer varias plazas.",
-      "url": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-26603",
-      "category": "empleo",
-      "published": "2026-12-19"
-    },
-    {
-      "id": "BOE-A-2026-26602",
-      "title": "Resolución de 11 de diciembre de 2026, del Ayuntamiento de Toledo, referente a la convocatoria para proveer varias plazas.",
-      "url": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-26602",
-      "category": "empleo",
-      "published": "2026-12-19"
-    },
-    {
-      "id": "BOE-A-2026-26601",
-      "title": "Resolución de 11 de diciembre de 2026, del Ayuntamiento de Ribamontán al Mar (Cantabria), referente a la convocatoria para proveer una plaza.",
-      "url": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-26601",
-      "category": "empleo",
-      "published": "2026-12-19"
-    },
-    {
-      "id": "BOE-A-2026-26600",
-      "title": "Resolución de 11 de diciembre de 2026, del Ayuntamiento de A Lama (Pontevedra), referente a la convocatoria para proveer varias plazas.",
-      "url": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-26600",
-      "category": "empleo",
-      "published": "2026-12-19"
-    },
-    {
-      "id": "BOE-A-2026-26599",
-      "title": "Resolución de 10 de diciembre de 2026, del Ayuntamiento de Guijuelo (Salamanca), referente a la convocatoria para proveer una plaza.",
-      "url": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-26599",
-      "category": "empleo",
-      "published": "2026-12-19"
-    },
-    {
-      "id": "BOE-A-2026-26598",
-      "title": "Resolución de 19 de noviembre de 2026, del Ayuntamiento de Villanueva de la Vera (Cáceres), referente a la convocatoria para proveer una plaza.",
-      "url": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-26598",
-      "category": "empleo",
-      "published": "2026-12-19"
-    },
-    {
-      "id": "BOE-A-2026-26597",
-      "title": "Resolución de 12 de noviembre de 2026, del Ayuntamiento de Sant Vicent del Raspeig/San Vicente del Raspeig (Alicante/Alacant), referente a la convocatoria para proveer varias plazas.",
-      "url": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-26597",
-      "category": "empleo",
-      "published": "2026-12-19"
     }
   ]
 }
