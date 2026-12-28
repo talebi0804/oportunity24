@@ -68,6 +68,19 @@ def parse(xml, expected_day):
     return rows
 
 def fetch(day):
+    """Retry a temporary network timeout once without skipping a day."""
+    try:
+        return _fetch_once(day)
+    except urllib.error.URLError as error:
+        if not isinstance(error.reason, TimeoutError):
+            raise
+    except TimeoutError:
+        pass
+    print(f"BOE timeout for {day}; retrying once after 3 seconds", file=sys.stderr)
+    time.sleep(3)
+    return _fetch_once(day)
+
+def _fetch_once(day):
     request = urllib.request.Request(BASE+day.strftime("%Y%m%d"), headers={"Accept":"application/xml","User-Agent":"OPORTUNITY24/1.0 (public metadata directory)"})
     try:
         with urllib.request.urlopen(request,timeout=25) as response:
