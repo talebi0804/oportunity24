@@ -3,7 +3,7 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
-<title>Convocatorias recientes de empleo público, becas y ayudas | OPORTUNITY 24</title>
+<title>Buscador del BOE por localidad · Empleo público, becas y ayudas | OPORTUNITY 24</title>
 <link rel="canonical" href="https://oportunity24.pages.dev/convocatorias">
 <meta name="description" content="Consulta publicaciones recientes del BOE, busca por localidad y categoría y accede a los portales oficiales de empleo, formación y becas.">
 <style>
@@ -13,24 +13,42 @@
 <body>
 <header><nav><a href="/"><strong>OPORTUNITY<span>24</span></strong></a><a href="/international">Empleo internacional</a></nav></header>
 <main>
-<section class="hero"><h1>Encuentra tu próxima oportunidad</h1><p>Consulta convocatorias recientes de empleo público, ayudas y becas publicadas en España y encuentra portales de trabajo y formación en Europa.</p></section>
-<section aria-labelledby="jobs"><h2 id="jobs">Buscar empleo y mejorar tu perfil</h2>
+<section class="hero"><h1>Buscador de empleo público, becas y ayudas del BOE</h1><p>Busca por localidad o puesto y consulta el anuncio oficial. <a style="color:#aff5e5" href="#guia-boe">Cómo distinguir una convocatoria de una corrección →</a></p></section>
+<section aria-labelledby="calls"><h2 id="calls">Convocatorias recientes del BOE</h2>
+<p>Publicaciones oficiales seleccionadas de los últimos días. La fecha mostrada es la de publicación, no la fecha límite: revisa el texto original y sus posibles correcciones antes de solicitar. No todas las plazas son de acceso libre ni todas las ayudas están abiertas.</p>
+<p class="muted">Basado en datos de la <a href="https://www.boe.es/" rel="noreferrer">Agencia Estatal Boletín Oficial del Estado</a>. <a href="https://www.boe.es/informacion/aviso_legal/" rel="noreferrer">Condiciones de reutilización</a>. Directorio independiente.</p>
+<p class="muted">Prueba a escribir una provincia y una palabra del puesto. Para ampliar los resultados, borra una de las palabras o selecciona «Todas las categorías».</p>
+<div class="filters"><label>Buscar por título o localidad<input type="search" id="query" placeholder="Ej. Alicante, informática..." autocomplete="off"></label><label>Categoría<select id="kind"><option value="">Todas las categorías</option><option value="empleo">Empleo público</option><option value="ayudas">Ayudas y subvenciones</option><option value="becas">Becas</option></select></label></div>
+<div id="quick-boe" hidden><div style="display:flex;gap:8px;flex-wrap:wrap"><button type="button" data-term="Barcelona">Barcelona</button><button type="button" data-term="Ayuntamiento">Ayuntamientos</button><button type="button" data-term="acceso libre">Acceso libre</button><button type="button" data-term="" style="color:#096d62;background:white;border:1px solid">Borrar filtros</button></div></div>
+<script>
+(()=>{
+ const box=document.getElementById('quick-boe'),q=document.getElementById('query'),category=document.getElementById('kind');
+ box.querySelectorAll('button').forEach(button=>button.onclick=()=>{
+  q.value=button.dataset.term;
+  category.value='';
+  q.dispatchEvent(new Event('input',{bubbles:true}));
+ });
+ box.hidden=false;
+})();
+</script>
+<p id="status" role="status" aria-live="polite">Si el listado tarda en aparecer, puedes <a href="/#convocatorias">consultar las convocatorias en la portada</a>.</p>
+<div class="grid" id="results"></div><button id="more" hidden>Mostrar más convocatorias</button>
+<noscript><p>Para usar el filtro necesitas JavaScript. También puedes consultar el <a href="https://www.boe.es/diario_boe/">diario oficial directamente</a>.</p></noscript>
+<p>Si buscas otras fechas o un proceso específico, consulta el <a href="https://www.boe.es/diario_boe/">sumario oficial del BOE</a>.</p>
+</section><section id="guia-boe" aria-labelledby="guia-titulo">
+<h2 id="guia-titulo">Cómo leer un anuncio del BOE antes de apuntarte</h2>
+<div class="grid">
+<article class="card"><h3>¿Buscas una plaza nueva?</h3><p>Prueba con el municipio. Un título como «varias plazas» puede ocultar el puesto que buscas. Abre el anuncio y busca el nombre de la categoría, las bases y el apartado de solicitudes.</p><a href="https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-27451">Ejemplo de Badalona · 29 dic 2026 →</a></article>
+<article class="card"><h3>¿El anuncio corrige otro anterior?</h3><p>En el ejemplo de Cádiz, el título menciona tanto la convocatoria como una corrección. Compara el texto corregido con el original y comprueba si cambia el plazo antes de usar la fecha más reciente.</p><a href="https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-27391">Corrección de la Universidad de Cádiz · 28 dic 2026 →</a></article>
+<article class="card"><h3>¿Ya presentaste la solicitud?</h3><p>Si encuentras una lista de admitidos, comprueba que corresponde a tu proceso. Revisa si es provisional o definitiva y dónde se publican los próximos pasos. Si faltan datos, busca las instrucciones de subsanación.</p><a href="#calls">Volver al buscador ↑</a></article>
+</div><p class="muted">Los ejemplos muestran cómo interpretar el título. Consulta el plazo vigente en la fuente oficial.</p></section><section aria-labelledby="jobs"><h2 id="jobs">Buscar empleo y mejorar tu perfil</h2>
 <div class="grid">
 <article class="card"><h3>Empléate · España</h3><p>Busca ofertas de empresas por profesión y localidad. Comprueba las condiciones de cada vacante.</p><a href="https://www.empleate.gob.es/" rel="noreferrer">Ir a Empléate →</a></article>
 <article class="card"><h3>EURES · Europa</h3><p>Consulta ofertas europeas a través de Europass. Revisa idioma, ubicación y requisitos de la oferta.</p><a href="https://europass.europa.eu/es/find-jobs" rel="noreferrer">Buscar trabajo en Europa →</a></article>
 <article class="card"><h3>Currículum y formación · Europa</h3><p>Prepara tu CV en Europass y explora sus recursos de aprendizaje antes de presentar una candidatura.</p><a href="https://europass.europa.eu/es" rel="noreferrer">Abrir Europass →</a></article>
 <article class="card"><h3>Becas y ayudas · España</h3><p>Consulta las convocatorias de educación y verifica si el plazo aplicable está abierto.</p><a href="https://www.becaseducacion.gob.es/becas-y-ayudas/" rel="noreferrer">Consultar becas →</a> · <a href="https://www.infosubvenciones.es/" rel="noreferrer">Buscar subvenciones →</a></article>
 </div></section>
-<section aria-labelledby="calls"><h2 id="calls">Convocatorias recientes del BOE</h2>
-<p>Publicaciones oficiales seleccionadas de los últimos días. La fecha mostrada es la de publicación, no la fecha límite: revisa el texto original y sus posibles correcciones antes de solicitar. No todas las plazas son de acceso libre ni todas las ayudas están abiertas.</p>
-<p class="muted">Basado en datos de la <a href="https://www.boe.es/" rel="noreferrer">Agencia Estatal Boletín Oficial del Estado</a>. <a href="https://www.boe.es/informacion/aviso_legal/" rel="noreferrer">Condiciones de reutilización</a>. Directorio independiente.</p>
-<p class="muted">Prueba a escribir una provincia y una palabra del puesto. Para ampliar los resultados, borra una de las palabras o selecciona «Todas las categorías».</p>
-<div class="filters"><label>Buscar por título o localidad<input type="search" id="query" placeholder="Ej. Alicante, informática..." autocomplete="off"></label><label>Categoría<select id="kind"><option value="">Todas las categorías</option><option value="empleo">Empleo público</option><option value="ayudas">Ayudas y subvenciones</option><option value="becas">Becas</option></select></label></div>
-<p id="status" role="status" aria-live="polite">Si el listado tarda en aparecer, puedes <a href="/#convocatorias">consultar las convocatorias en la portada</a>.</p>
-<div class="grid" id="results"></div><button id="more" hidden>Mostrar más convocatorias</button>
-<noscript><p>Para usar el filtro necesitas JavaScript. También puedes consultar el <a href="https://www.boe.es/diario_boe/">diario oficial directamente</a>.</p></noscript>
-<p>Si buscas otras fechas o un proceso específico, consulta el <a href="https://www.boe.es/diario_boe/">sumario oficial del BOE</a>.</p>
-</section>
+
 <aside class="notice"><h2 style="margin-top:0">Antes de presentar una solicitud</h2><ol class="guides"><li>Abre el anuncio oficial y comprueba el puesto, el plazo y los requisitos.</li><li>Verifica dónde debes entregar la solicitud y las condiciones del proceso. Consulta posibles rectificaciones en la fuente.</li><li>Desconfía de ofertas que pidan dinero a cambio de conseguir una entrevista o contratarte. Nunca compartas tus documentos con una empresa sin verificar.</li></ol>OPORTUNITY 24 no contrata, no recibe solicitudes, no cobra y no garantiza empleo o ayudas.</aside>
 <section id="o24-stats" lang="es" hidden aria-labelledby="o24-stats-title">
 <style>#o24-stats{margin:1rem auto;max-width:42rem;padding:1rem;background:#fff;color:#14213a;border:1px solid #cedae5;border-radius:14px;text-align:left;font:1rem/1.5 system-ui}#o24-stats h2{font-size:1.1rem;margin:0}#o24-stats button{margin:.3rem .4rem .3rem 0;border:1px solid #155396;border-radius:10px;padding:.7rem 1rem;background:white;color:#155396;font:inherit;cursor:pointer}#o24-stats button[aria-pressed=true]{background:#155396;color:white}</style>
