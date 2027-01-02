@@ -1,9 +1,16 @@
 {
   "source": "Agencia Estatal Boletín Oficial del Estado",
   "license": "https://www.boe.es/informacion/aviso_legal/",
-  "checked_at": "2027-01-01",
+  "checked_at": "2027-01-02",
   "partial": false,
   "entries": [
+    {
+      "id": "BOE-A-2027-103",
+      "title": "Resolución de 22 de diciembre de 2026, de la Universidad Jaume I, por la que se convoca proceso selectivo para ingreso, por el sistema general de acceso libre y por el turno de reserva para personas con diversidad funcional, en la Escala Auxiliar Básica de Apoyo Administrativo.",
+      "url": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2027-103",
+      "category": "empleo",
+      "published": "2027-01-02"
+    },
     {
       "id": "BOE-B-2026-43021",
       "title": "Extracto de la Orden de 29 de diciembre de 2026 por la que se convocan subvenciones para la financiación de proyectos innovadores para la transformación territorial y la lucha contra la despoblación, promovidos por entidades sin ánimo de lucro, durante el ejercicio de 2026",
@@ -402,90 +409,6 @@
       "url": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-27348",
       "category": "empleo",
       "published": "2026-12-28"
-    },
-    {
-      "id": "BOE-A-2026-27256",
-      "title": "Resolución de 22 de diciembre de 2026, del Ayuntamiento de Toledo, Patronato Municipal del Teatro de Rojas, referente a la convocatoria para proveer varias plazas.",
-      "url": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-27256",
-      "category": "empleo",
-      "published": "2026-12-26"
-    },
-    {
-      "id": "BOE-A-2026-27255",
-      "title": "Resolución de 22 de diciembre de 2026, del Ayuntamiento de Monreal de Ariza (Zaragoza), referente a la convocatoria para proveer una plaza.",
-      "url": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-27255",
-      "category": "empleo",
-      "published": "2026-12-26"
-    },
-    {
-      "id": "BOE-A-2026-27254",
-      "title": "Resolución de 22 de diciembre de 2026, del Ayuntamiento de Pol (Lugo), referente a la convocatoria para proveer una plaza.",
-      "url": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-27254",
-      "category": "empleo",
-      "published": "2026-12-26"
-    },
-    {
-      "id": "BOE-A-2026-27253",
-      "title": "Resolución de 22 de diciembre de 2026, del Cabildo Insular de Tenerife (Santa Cruz de Tenerife), referente a la convocatoria para proveer varias plazas.",
-      "url": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-27253",
-      "category": "empleo",
-      "published": "2026-12-26"
-    },
-    {
-      "id": "BOE-A-2026-27252",
-      "title": "Resolución de 22 de diciembre de 2026, del Ayuntamiento de Mengíbar (Jaén), referente a la convocatoria para proveer una plaza.",
-      "url": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-27252",
-      "category": "empleo",
-      "published": "2026-12-26"
-    },
-    {
-      "id": "BOE-A-2026-27251",
-      "title": "Resolución de 22 de diciembre de 2026, de la Comarca del Bajo Aragón (Teruel), referente a la convocatoria para proveer una plaza.",
-      "url": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-27251",
-      "category": "empleo",
-      "published": "2026-12-26"
-    },
-    {
-      "id": "BOE-A-2026-27250",
-      "title": "Resolución de 22 de diciembre de 2026, del Ayuntamiento de Carreño (Asturias), referente a la convocatoria para proveer una plaza.",
-      "url": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-27250",
-      "category": "empleo",
-      "published": "2026-12-26"
-    },
-    {
-      "id": "BOE-A-2026-27249",
-      "title": "Resolución de 21 de diciembre de 2026, del Cabildo Insular de Las Palmas de Gran Canaria (Las Palmas), referente a la convocatoria para proveer una plaza.",
-      "url": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-27249",
-      "category": "empleo",
-      "published": "2026-12-26"
-    },
-    {
-      "id": "BOE-A-2026-27248",
-      "title": "Resolución de 21 de diciembre de 2026, del Ayuntamiento de Fuentes (Cuenca), referente a la convocatoria para proveer una plaza.",
-      "url": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-27248",
-      "category": "empleo",
-      "published": "2026-12-26"
-    },
-    {
-      "id": "BOE-A-2026-27247",
-      "title": "Resolución de 21 de diciembre de 2026, del Ayuntamiento de Pájara (Las Palmas), referente a la convocatoria para proveer varias plazas.",
-      "url": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-27247",
-      "category": "empleo",
-      "published": "2026-12-26"
-    },
-    {
-      "id": "BOE-A-2026-27246",
-      "title": "Resolución de 18 de diciembre de 2026, del Cabildo Insular de Tenerife (Santa Cruz de Tenerife), referente a la convocatoria para proveer varias plazas.",
-      "url": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-27246",
-      "category": "empleo",
-      "published": "2026-12-26"
-    },
-    {
-      "id": "BOE-A-2026-27243",
-      "title": "Resolución de 21 de diciembre de 2026, de la Delegación Especial del Estado en el Consorcio de la Zona Franca de Vigo, por la que se convoca proceso selectivo para ingreso, por el sistema general de acceso libre, en plazas de personal laboral fijo.",
-      "url": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-27243",
-      "category": "empleo",
-      "published": "2026-12-26"
     }
   ]
 }
